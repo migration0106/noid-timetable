@@ -1,0 +1,13 @@
+{
+  "name": "noid-timetable",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NOID 행사 실시간 타임테이블 (서버 시간 동기화)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

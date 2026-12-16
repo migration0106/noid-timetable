@@ -1,0 +1,6 @@
+# DOMAIN 환경 변수(.env)의 도메인으로 접속을 받아요.
+# Caddy가 Let's Encrypt 인증서를 자동으로 받아 HTTPS로 제공해요.
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy app:3000
+}
